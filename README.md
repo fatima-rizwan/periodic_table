@@ -221,3 +221,12 @@ After importing the database, verify its records using PostgreSQL:
 SELECT * FROM elements;
 SELECT * FROM properties;
 SELECT * FROM types;
+
+## 🎓 Project Completion
+
+This project demonstrates practical skills in:
+
+- Relational database design using PostgreSQL.
+- Writing SQL queries and managing database relationships.
+- Automating database searches with Bash.
+- Using Git for version control and project tracking.
