@@ -188,3 +188,12 @@ EOF
 Built with 💜 using PostgreSQL, SQL, and Bash.
 
 </div>
+## 🔒 Data Integrity
+
+The database uses constraints to maintain accurate and consistent records:
+
+- Primary keys uniquely identify records in all three tables.
+- Element names and symbols must be unique.
+- Each property record references an existing element through `atomic_number`.
+- Each property record references a valid element category through `type_id`.
+- The `properties.type_id` column defaults to `3` when no type is specified.
