@@ -212,3 +212,12 @@ Examples:
 
 ```text
 Each search retrieves the matching element's details from the PostgreSQL database.
+
+## 🧪 Database Verification
+
+After importing the database, verify its records using PostgreSQL:
+
+```sql
+SELECT * FROM elements;
+SELECT * FROM properties;
+SELECT * FROM types;
