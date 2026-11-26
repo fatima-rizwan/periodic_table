@@ -197,3 +197,18 @@ The database uses constraints to maintain accurate and consistent records:
 - Each property record references an existing element through `atomic_number`.
 - Each property record references a valid element category through `type_id`.
 - The `properties.type_id` column defaults to `3` when no type is specified.
+
+## 🔎 Element Search Examples
+
+The `element.sh` script supports searching by atomic number, chemical symbol, or element name.
+
+Examples:
+
+```bash
+./element.sh 1
+./element.sh He
+./element.sh Carbon
+
+
+```text
+Each search retrieves the matching element's details from the PostgreSQL database.
